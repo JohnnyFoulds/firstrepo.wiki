@@ -9,3 +9,6 @@ I also really want to use images in these wiki pages, for example screen recordi
 
 As a side note, ScreenToGif is an Open Source project also hosted on GitHub:
 https://github.com/NickeManarin/ScreenToGif/
+
+## GitHub Marketplace
+Have a quick look at https://github.com/marketplace/zenhub and how I can use it as a Agile Project Management tool.
