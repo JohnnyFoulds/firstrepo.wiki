@@ -7,4 +7,5 @@ I also really want to use images in these wiki pages, for example screen recordi
 
 [[images/clone.gif]]
 
-As a side note, ScreenToGif is an Open Source project also hosted on GitHub - https://github.com/NickeManarin/ScreenToGif/.
+As a side note, ScreenToGif is an Open Source project also hosted on GitHub:
+https://github.com/NickeManarin/ScreenToGif/
