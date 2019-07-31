@@ -6,3 +6,5 @@ I was very happy to see that I can use the `Markdown` language and that it is al
 I also really want to use images in these wiki pages, for example screen recordings such as the following recorded with [ScreenToGif](https://www.screentogif.com/). To do that I simply clone the wiki repo locally and the add the images and push it back to GitHub.
 
 [[images/clone.gif]]
+
+As a side note, ScreenToGif is an Open Source project also hosted on GitHub - https://github.com/NickeManarin/ScreenToGif/.
