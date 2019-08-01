@@ -9,10 +9,7 @@ I like editing my .md files in Notepad++ but noticed that some spelling and typi
 
 ## Mathematics for Data Science
 
-https://www.coursera.org/specializations/mathematics-machine-learning
-
-https://academy.microsoft.com/en-us/tracks/data-science
-
-https://www.edx.org/course/essential-math-for-machine-learning-python-edition-3
-
-https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
+- https://www.coursera.org/specializations/mathematics-machine-learning
+- https://academy.microsoft.com/en-us/tracks/data-science
+- https://www.edx.org/course/essential-math-for-machine-learning-python-edition-3
+- https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
