@@ -8,3 +8,11 @@ I like editing my .md files in Notepad++ but noticed that some spelling and typi
 4. Copy the dictionaries to where it is configured in the plugin settings: \Notepad++\plugins\Config\Hunspell
 
 ## Mathematics for Data Science
+
+https://www.coursera.org/specializations/mathematics-machine-learning
+
+https://academy.microsoft.com/en-us/tracks/data-science
+
+https://www.edx.org/course/essential-math-for-machine-learning-python-edition-3
+
+https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
