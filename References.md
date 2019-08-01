@@ -1,4 +1,4 @@
-This page serves as a list of references of things I will need to look at in the future such as reference articles I will need in the future, technologies I need to look at, and additional trying that might be useful.
+This page serves as a list of references of things I will need to look at in the future such as reference articles I will need in the future, technologies I need to look at, and additional things that might be useful.
 
 ## Notepad++ Spellcheck
 I like editing my .md files in Notepad++ but noticed that some spelling and typing mistakes creeps in the whole time, so here are the instructions to enable some spell check in notepad++
