@@ -1,0 +1,1 @@
+This page serves as a list of references of things I will need to look at in the future such as reference articles I will need in the future, technologies I need to look at, and additional trying that might be usefull.
