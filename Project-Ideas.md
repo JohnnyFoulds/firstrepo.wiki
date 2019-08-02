@@ -6,6 +6,9 @@ Build a Kafka producer similar to KafkaTailer but use .NET Core and write it as 
 ### Reference Material
 - JVM Implementation - https://github.com/johnmpage/KafkaTailer
 - Creating Windows Services with .NET Core - https://www.pmichaels.net/2019/01/08/creating-a-windows-service-using-net-core-2-2/
+- .NET Core FileSystemWatcher Class - https://docs.microsoft.com/en-us/dotnet/api/system.io.filesystemwatcher?view=netstandard-2.0
+- Tail.NET - https://www.codeproject.com/Articles/7568/Tail-NET
+- Tailf - https://github.com/kerryjiang/Tailf
 
 `#IKA`
 
