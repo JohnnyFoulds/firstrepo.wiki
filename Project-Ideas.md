@@ -3,7 +3,7 @@ This page serves as a reference for me of possible future projects I want to wor
 ## IIS Logs Kafka Producer
 Build a Kafka producer similar to KafkaTailer but use .NET Core and write it as a Windows Service so that it does not need a JVM deployed on the server.
 
-### Reference Material
+### References
 - JVM Implementation - https://github.com/johnmpage/KafkaTailer
 - Creating Windows Services with .NET Core - https://www.pmichaels.net/2019/01/08/creating-a-windows-service-using-net-core-2-2/
 - .NET Core FileSystemWatcher Class - https://docs.microsoft.com/en-us/dotnet/api/system.io.filesystemwatcher?view=netstandard-2.0
@@ -24,7 +24,7 @@ The intention of acquiring this information is to do some basic analysis and det
 5. Analyse the job description and look for trends and what they are looking for. 
 5. Do further analysis based on salary and the data above to decide what job to pursue (Try Zeppelin to do graphs).
 
-### Reference Material
+### References
 - Kafka to HDFS/S3 Batch Ingestion Through Spark - https://dzone.com/articles/kafka-gt-hdfss3-batch-ingestion-through-spark
 - LinkedIn Profile Scraping - I found the following article of somebody having a similar idea but instead he looked at LinkedIn to find profiles of people already employed in the field and then draw conclusions from that, I should definitely also look at this as part of the project. 
 https://towardsdatascience.com/i-wasnt-getting-hired-as-a-data-scientist-so-i-sought-data-on-who-is-c59afd7d56f5
