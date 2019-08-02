@@ -3,8 +3,28 @@ This page serves as a reference for me of possible future projects I want to wor
 ## IIS Logs Kafka Producer
 Build a Kafka producer similar to KafkaTailer but use .NET Core and write it as a Windows Service so that it does not need a JVM deployed on the server.
 
-`#IKA`
-
 ### Reference Material
 - JVM Implementation - https://github.com/johnmpage/KafkaTailer
 - Creating Windows Services with .NET Core - https://www.pmichaels.net/2019/01/08/creating-a-windows-service-using-net-core-2-2/
+
+`#IKA`
+
+## RPA Job Scraping
+Use [UiPath](https://www.uipath.com/) to scrape job postings from sites such as https://www.careerjunction.co.za and https://www.indeed.co.za/
+
+The intention of acquiring this information is to do some basic analysis and determine what the job market is looking for and which of my skills I should best focus on when looking to change roles or upskill.
+
+1. Have a list of keywords to search for such as: C#, .NET Core, Cassandra, UiPath, Apache Spark, Hadoop, etc.
+2. For each separate keyword extract the job title, salary & job description etc. to be processed later. 
+3. Instead if just writing a csv, Use a Kafka producer and then have a Scala Kafka steaming consumer that loads this data into HIVE. 
+4. When batching the steams also use the opportunity to make sure duplicates are not inserted to the data warehouse. Review the [Lambda Architecture Course](https://app.pluralsight.com/library/courses/spark-kafka-cassandra-applying-lambda-architecture) on Pluralsight. 
+5. Analyse the job description and look for trends and what they are looking for. 
+5. Do further analysis based on salary and the data above to decide what job to pursue (Try Zeppelin to do graphs).
+
+### Reference Material
+- Kafka to HDFS/S3 Batch Ingestion Through Spark - https://dzone.com/articles/kafka-gt-hdfss3-batch-ingestion-through-spark
+- LinkedIn Profile Scraping - I found the following article of somebody having a similar idea but instead he looked at LinkedIn to find profiles of people already employed in the field and then draw conclusions from that, I should definitely also look at this as part of the project. 
+https://towardsdatascience.com/i-wasnt-getting-hired-as-a-data-scientist-so-i-sought-data-on-who-is-c59afd7d56f5
+- Spark Text Analytics - https://community.hortonworks.com/articles/84781/spark-text-analytics-uncovering-data-driven-topics.html
+
+`#RJS`
