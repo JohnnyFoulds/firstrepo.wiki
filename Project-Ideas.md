@@ -6,5 +6,5 @@ Build a Kafka producer similar to KafkaTailer but use .NET Core and write it as 
 `#IKA`
 
 ### Reference Material
-- JVM Implementation: https://github.com/johnmpage/KafkaTailer
-- Creating Windows Services with .NET Core: https://www.pmichaels.net/2019/01/08/creating-a-windows-service-using-net-core-2-2/
+- JVM Implementation - https://github.com/johnmpage/KafkaTailer
+- Creating Windows Services with .NET Core - https://www.pmichaels.net/2019/01/08/creating-a-windows-service-using-net-core-2-2/
