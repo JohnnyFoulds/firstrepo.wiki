@@ -7,6 +7,10 @@ I like editing my .md files in Notepad++ but noticed that some spelling and typi
 3. Download the dictionaries from https://github.com/ropensci/hunspell/tree/master/inst/dict
 4. Copy the dictionaries to where it is configured in the plugin settings: \Notepad++\plugins\Config\Hunspell
 
+## JSON Viewer
+The following is a useful online JSON Viewer:
+http://jsonviewer.stack.hu/
+
 ## Mathematics for Data Science
 
 - https://www.coursera.org/specializations/mathematics-machine-learning
