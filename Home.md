@@ -14,6 +14,8 @@ https://github.com/NickeManarin/ScreenToGif/
 Instead of using a paid for product like Microsoft Visio using [Lucidchart](https://www.lucidchart.com) seems like a very good option. The site even have some UML tutorials on it such as this one:
 https://www.lucidchart.com/pages/uml-activity-diagram
 
+[[images/view_model.png]]
+
 Also review the [Requirements Modeling – Object Oriented Analysis](https://app.pluralsight.com/player?course=software-engineering-essentials&author=mohamad-halabi&name=software-engineering-essentials-m5-ooa&clip=0&mode=live) of the Software Engineering Essentials course on Pluralsight.
 
 ## GitHub Marketplace
