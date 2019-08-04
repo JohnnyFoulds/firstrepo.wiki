@@ -10,5 +10,11 @@ I also really want to use images in these wiki pages, for example screen recordi
 As a side note, ScreenToGif is an Open Source project also hosted on GitHub:
 https://github.com/NickeManarin/ScreenToGif/
 
+## Diagrams
+Instead of using a paid for product like Microsoft Visio using [Lucidchart](https://www.lucidchart.com) seems like a very good option. The site even have some UML tutorials on it such as this one:
+https://www.lucidchart.com/pages/uml-activity-diagram
+
+Also review the [Requirements Modeling – Object Oriented Analysis](https://app.pluralsight.com/player?course=software-engineering-essentials&author=mohamad-halabi&name=software-engineering-essentials-m5-ooa&clip=0&mode=live) of the Software Engineering Essentials course on Pluralsight.
+
 ## GitHub Marketplace
 Have a quick look at https://github.com/marketplace/zenhub and how I can use it as a Agile Project Management tool.
