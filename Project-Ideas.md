@@ -36,7 +36,7 @@ https://towardsdatascience.com/i-wasnt-getting-hired-as-a-data-scientist-so-i-so
 This project idea is to test the different ways to scale out Apache Spark for remote processing.
 1. Connect the [Apache Zeppelin Docker Image](https://github.com/JohnnyFoulds/nyc-job-exploration/wiki) to the [Local Hadoop Cluster](https://github.com/JohnnyFoulds/local-hadoop).
 2. Deploy OpenShift on the EXSi server created for [local-hadoop](https://github.com/JohnnyFoulds/local-hadoop/wiki/vSphere).
-3. Extend the Apache Spark [Development Docker Images](https://github.com/JohnnyFoulds/spark-dev) and use them to create a Standalone Spark Cluster.
+3. Extend the Apache Spark [Development Docker Image](https://github.com/JohnnyFoulds/spark-dev) and use them to create a Standalone Spark Cluster.
 4. Create a Zeppelin Dockerfile based on `apache/zeppelin:0.8.1` that can connect to [Databricks](Databricks).
 
 ### References
