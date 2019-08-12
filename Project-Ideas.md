@@ -15,11 +15,11 @@ Build a Kafka producer similar to KafkaTailer but use .NET Core and write it as 
 ## RPA Job Scraping
 Use [UiPath](https://www.uipath.com/) to scrape job postings from sites such as https://www.careerjunction.co.za and https://www.indeed.co.za/
 
-The intention of acquiring this information is to do some basic analysis and determine what the job market is looking for and which of my skills I should best focus on when looking to change roles or upskill.
+The intention of acquiring this information is to do some basic analysis and determine what the job market is looking for and which of my skills I should best focus on when looking to change roles or up-skill.
 
 1. Have a list of keywords to search for such as: C#, .NET Core, Cassandra, UiPath, Apache Spark, Hadoop, etc.
 2. For each separate keyword extract the job title, salary & job description etc. to be processed later. 
-3. Instead if just writing a csv, Use a Kafka producer and then have a Scala Kafka steaming consumer that loads this data into HIVE. 
+3. Instead if just writing a CSV, Use a Kafka producer and then have a Scala Kafka steaming consumer that loads this data into HIVE. 
 4. When batching the steams also use the opportunity to make sure duplicates are not inserted to the data warehouse. Review the [Lambda Architecture Course](https://app.pluralsight.com/library/courses/spark-kafka-cassandra-applying-lambda-architecture) on Pluralsight. 
 5. Analyse the job description and look for trends and what they are looking for. 
 5. Do further analysis based on salary and the data above to decide what job to pursue (Try Zeppelin to do graphs).
@@ -31,3 +31,14 @@ https://towardsdatascience.com/i-wasnt-getting-hired-as-a-data-scientist-so-i-so
 - Spark Text Analytics - https://community.hortonworks.com/articles/84781/spark-text-analytics-uncovering-data-driven-topics.html
 
 `#RJS`
+
+## Scaling Spark
+This project idea is to test the different ways to scale out Apache Spark for remote processing.
+1. Connect the [Apache Zeppelin](https://github.com/JohnnyFoulds/nyc-job-exploration/wiki) to a Local [Hadoop Cluster](https://github.com/JohnnyFoulds/local-hadoop).
+2. Deploy OpenShift on the EXSi server created for [local-hadoop](https://github.com/JohnnyFoulds/local-hadoop/wiki/vSphere).
+3. Extend the Apache Spark [Development Docker Images](https://github.com/JohnnyFoulds/spark-dev) and use them to create a Standalone Spark Cluster.
+4. Create a Zeppelin Dockerfile based on `apache/zeppelin:0.8.1` that can connect to [Databricks](Databricks).
+
+### References
+- Deploying OpenShift Container Platform 3 on VMware vSphere - https://access.redhat.com/articles/2745171
+- Creating a Spark Standalone Cluster with Docker and docker-compose - https://medium.com/@marcovillarreal_40011/creating-a-spark-standalone-cluster-with-docker-and-docker-compose-ba9d743a157f
