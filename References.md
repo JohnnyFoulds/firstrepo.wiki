@@ -7,6 +7,15 @@ I like editing my .md files in Notepad++ but noticed that some spelling and typi
 3. Download the dictionaries from https://github.com/ropensci/hunspell/tree/master/inst/dict
 4. Copy the dictionaries to where it is configured in the plugin settings: \Notepad++\plugins\Config\Hunspell
 
+## Notepad++ Markdown Viewer
+The [markdown-plus-plus](https://github.com/Edditoria/markdown-plus-plus) project on GitHub provides a User Defined Language XML file for Markdown syntax highlighting in Notepad++.
+
+1. Download the [Markdown language definition file](https://raw.githubusercontent.com/Edditoria/markdown-plus-plus/master/theme-default/userDefinedLang-markdown.default.modern.xml).
+2. In Notepad++ menu, click `Language` and select `Define your language...` .
+3. In User Defined Language windows, click `Import` then open the xml file.
+4. Restart Notepad++.
+5. Open and test with a Markdown file e.g. [Home.md]
+
 ## JSON Viewer
 The following is a useful online JSON Viewer:
 http://jsonviewer.stack.hu/
