@@ -16,6 +16,12 @@ The [markdown-plus-plus](https://github.com/Edditoria/markdown-plus-plus) projec
 4. Restart Notepad++.
 5. Open and test with a Markdown file e.g. [Home.md]
 
+## Notepad++ WSL
+In the WSL use the following command to create a symbolic link to Notepad++ so that it can be executed from the command line:
+```
+sudo ln -s "/mnt/c/Program Files/Notepad++/notepad++.exe" /usr/sbin/notepad++
+```
+
 ## JSON Viewer
 The following is a useful online JSON Viewer:
 http://jsonviewer.stack.hu/
