@@ -22,7 +22,8 @@ The intention of acquiring this information is to do some basic analysis and det
 3. Instead if just writing a CSV, Use a Kafka producer and then have a Scala Kafka steaming consumer that loads this data into HIVE. 
 4. When batching the steams also use the opportunity to make sure duplicates are not inserted to the data warehouse. Review the [Lambda Architecture Course](https://app.pluralsight.com/library/courses/spark-kafka-cassandra-applying-lambda-architecture) on Pluralsight. 
 5. Analyse the job description and look for trends and what they are looking for. 
-5. Do further analysis based on salary and the data above to decide what job to pursue (Try Zeppelin to do graphs).
+6. Do further analysis based on salary and the data above to decide what job to pursue (use Zeppelin to do graphs).
+7. Have a look at an article of on [Scala vs. Other Technologies](https://data-flair.training/blogs/scala-job-opportunities/) to see the interesting analysis they have done in section 4.
 
 ### References
 - Kafka to HDFS/S3 Batch Ingestion Through Spark - https://dzone.com/articles/kafka-gt-hdfss3-batch-ingestion-through-spark
@@ -30,6 +31,7 @@ The intention of acquiring this information is to do some basic analysis and det
 https://towardsdatascience.com/i-wasnt-getting-hired-as-a-data-scientist-so-i-sought-data-on-who-is-c59afd7d56f5
 - Spark Text Analytics - https://community.hortonworks.com/articles/84781/spark-text-analytics-uncovering-data-driven-topics.html
 - 10 Great Programming Projects to Improve Your Resume and Learn to Program - https://dev.to/seattledataguy/10-great-programming-projects-to-improve-your-resume-and-learn-to-program-1e2h
+- 4. Scala vs. Other Technologies - https://data-flair.training/blogs/scala-job-opportunities/
 
 `#RJS`
 
