@@ -58,12 +58,16 @@ If you have a problem where the system boots but the file system is read-only pe
 3. Where the file system is `ro` change it to `rw`.
 [[images/GRUB.png]]
 4. Press `F10` to boot.
-
+5. The system should boot normally and you can log in.
+6. See what the uuid of the boot disk is with `ls -l /dev/disk/by-uuid`
+7. Edit the `/etc/fstab` file if it is not correct.
+8. Reboot the system
 
 ## Web References
 - Backup Linux Servers to Google Drive - https://www.experts-exchange.com/articles/29279/Backup-Linux-Servers-to-Google-Drive.html
 - BackupYourSystem/TAR - https://help.ubuntu.com/community/BackupYourSystem/TAR
 - Bash script to backup data to google drive [duplicate] - https://stackoverflow.com/questions/33063673/bash-script-to-backup-data-to-google-drive
 - How do I change file system in recovery mode to read-write mode? - https://askubuntu.com/questions/117950/how-do-i-change-file-system-in-recovery-mode-to-read-write-mode
--  after 18.04 install, read-only file system - https://ubuntuforums.org/showthread.php?t=2394477
+- after 18.04 install, read-only file system - https://ubuntuforums.org/showthread.php?t=2394477
+- Permanent GRUB edit from RO to RW - https://askubuntu.com/questions/468846/permanent-grub-edit-from-ro-to-rw/570873
 - How to Configure the GRUB2 Boot Loader’s Settings - https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/
