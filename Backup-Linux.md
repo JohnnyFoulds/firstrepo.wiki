@@ -46,7 +46,7 @@ For the system to boot, you will need to restore grub. To do this, you will need
 ```
 sudo -s
 for f in dev dev/pts proc ; do mount --bind /$f /media/[MOUNT_POINT]/$f ; done
-chroot /media/whatever
+chroot /media/[MOUNT_POINT]
 dpkg-reconfigure grub-pc
 ```
 You will get a menu asking you what drive(s) grub should be installed on. Choose whatever drive(s) the computer will be booting from.
