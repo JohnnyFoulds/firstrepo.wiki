@@ -51,8 +51,19 @@ dpkg-reconfigure grub-pc
 ```
 You will get a menu asking you what drive(s) grub should be installed on. Choose whatever drive(s) the computer will be booting from.
 
+## Read-Only File System
+If you have a problem where the system boots but the file system is read-only perform the following steps:
+1. Reboot and hold down the `Shift` key to open the GRUB menu.
+2. Choose `Advanced Options` the `e` to edit the commands.
+3. Where the file system is `ro` change it to `rw`.
+[[images/GRUB.png]]
+4. Press `F10` to boot.
+
+
 ## Web References
 - Backup Linux Servers to Google Drive - https://www.experts-exchange.com/articles/29279/Backup-Linux-Servers-to-Google-Drive.html
 - BackupYourSystem/TAR - https://help.ubuntu.com/community/BackupYourSystem/TAR
 - Bash script to backup data to google drive [duplicate] - https://stackoverflow.com/questions/33063673/bash-script-to-backup-data-to-google-drive
-
+- How do I change file system in recovery mode to read-write mode? - https://askubuntu.com/questions/117950/how-do-i-change-file-system-in-recovery-mode-to-read-write-mode
+-  after 18.04 install, read-only file system - https://ubuntuforums.org/showthread.php?t=2394477
+- How to Configure the GRUB2 Boot Loader’s Settings - https://www.howtogeek.com/196655/how-to-configure-the-grub2-boot-loaders-settings/
