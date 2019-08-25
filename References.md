@@ -22,6 +22,11 @@ In the WSL use the following command to create a symbolic link to Notepad++ so t
 sudo ln -s "/mnt/c/Program Files/Notepad++/notepad++.exe" /usr/sbin/notepad++
 ```
 
+## Notepad++ edit ofer SSH FTP
+Files on a Linux server can be edited with Notepad++ over a SFTP with the [NppFTP plugin](https://github.com/ashkulz/NppFTP/releases/tag/v0.29.0).
+
+Installation is very simple you just copy the `NppFTP.dll` file to the `\Notepad++\plugins` folder.
+
 ## JSON Viewer
 The following is a useful online JSON Viewer:
 http://jsonviewer.stack.hu/
