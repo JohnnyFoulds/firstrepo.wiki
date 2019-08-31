@@ -1,15 +1,5 @@
 This page contains some resources to prepare for a technical C# Developer position.
 
-# SQL Server 2012
-## Queries and Joins
-Data selection queries, subqueries and joins in extracting data from SQL Server 2012 databases.
-
-## Performance Tuning
-Evaluate and improve SQL Server 2012 query response times. Monitoring tools and the impact of indices and partitions on query performance.
-
-## Transact-SQL Data Definition Language (DDL)
-Working with SQL Server 2012 tables and views including the creation, update, insertion and deletion of values, and rows and columns including TOP.
-
 # C# 5.0
 ## Collections, Arrays and Generics 
 The use of the framework collection classes and the generic versions of these using C# 5.0.
@@ -41,6 +31,21 @@ Arrays and collections and how JavaScript represents sets of related objects.
 Browser based JavaScript Security as well as persistent storage techniques on the client. Security issues such as same origin policy.
 Persistent storage techniques through the use of cookies in JavaScript.
 
+# SQL Server 2012
+## Queries and Joins
+Data selection queries, subqueries and joins in extracting data from SQL Server 2012 databases.
+
+## MSDN References
+- Transact-SQL Reference [R] - https://docs.microsoft.com/en-us/sql/t-sql/queries/select-examples-transact-sql?view=sql-server-2017
+
+### Books
+- SQL Server 2012 T-SQL Recipes (PDF) - http://dbmanagement.info/IT_Books/SQL_Server_2012_T-SQL_Recipes,_3rd_Edition_from_dbmanagement.info.pdf
+
+## Performance Tuning
+Evaluate and improve SQL Server 2012 query response times. Monitoring tools and the impact of indices and partitions on query performance.
+
+## Transact-SQL Data Definition Language (DDL)
+Working with SQL Server 2012 tables and views including the creation, update, insertion and deletion of values, and rows and columns including TOP.
 
 # REST Web Services
 Representational State Transfer (REST) style architecture, design and implementation for RESTful Web Services.
