@@ -61,6 +61,8 @@ Edit `/etc/openmediavault/config.xml` to update the existing mounted drives.
 omv-mkconf fstab
 ```
 
+Also just do `sed -i 's/noexec/exec/g' /etc/fstab` if the above command fails and reboot.
+
 
 ## Web References
 - Repair a Corrupt Database - https://support.plex.tv/articles/201100678-repair-a-corrupt-database/
