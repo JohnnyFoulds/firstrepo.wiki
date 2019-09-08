@@ -57,6 +57,10 @@ OMV_FSTAB_MNTOPS_EXT4="defaults,nofail,user_xattr,exec,usrjquota=aquota.user,grp
 ### Existing Mounts
 Edit `/etc/openmediavault/config.xml` to update the existing mounted drives.
 
+```console
+omv-mkconf fstab
+```
+
 
 ## Web References
 - Repair a Corrupt Database - https://support.plex.tv/articles/201100678-repair-a-corrupt-database/
